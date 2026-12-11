@@ -35,22 +35,22 @@ Total: **7,016** lines of code across **23** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 163 · **Forks**: 4 · **Open issues**: 5 · **Contributors**: 3
+- **Stars**: 163 · **Forks**: 5 · **Open issues**: 5 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 96
+- **Releases**: 7 · **Merged PRs**: 2 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 96
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 2 | 0 | 0 | 0 | 0 | 11 |
-| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 25 |
-| last180d | 2026-06-13 | 2 | 0 | 0 | 0 | 0 | 30 |
-| 360d | 2025-12-15 | 7 | 2 | 0 | 4 | 1 | 93 |
-| last720d | 2024-12-20 | 7 | 2 | 0 | 4 | 1 | 96 |
+| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 2 | 0 | 1 | 0 | 0 | 11 |
+| 90d | 2026-09-12 | 2 | 0 | 1 | 0 | 0 | 25 |
+| last180d | 2026-06-14 | 2 | 0 | 1 | 0 | 0 | 30 |
+| 360d | 2025-12-16 | 7 | 2 | 1 | 4 | 1 | 93 |
+| last720d | 2024-12-21 | 7 | 2 | 1 | 4 | 1 | 96 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:14:48Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:16:36Z._
