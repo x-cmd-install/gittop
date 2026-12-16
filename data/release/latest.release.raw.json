@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 588,
       "digest": "sha256:a68771154f941e9212791e1ce4f4ff90aaeeb46e29c2ee0543003b46d2c37f40",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T13:17:12Z",
       "updated_at": "2026-12-15T13:17:13Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3762251,
       "digest": "sha256:00af7b6853379a833a1c8611b02f21e2b8d7aee9d9f10362667f4ebb9aacffb5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-15T13:17:12Z",
       "updated_at": "2026-12-15T13:17:13Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3463559,
       "digest": "sha256:459baf69cd8c0e7d132134a262535c987b5d0c92b31a079b1a1288cfe04a3be9",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-15T13:17:12Z",
       "updated_at": "2026-12-15T13:17:13Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3699883,
       "digest": "sha256:8a645dca4e64c593a411db06f69133693e186e81fa3c284e4f57ef220c8e17d7",
-      "download_count": 1,
+      "download_count": 13,
       "created_at": "2026-12-15T13:17:11Z",
       "updated_at": "2026-12-15T13:17:11Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3337575,
       "digest": "sha256:04ee6e17df328cf37271dfae824578fedae4bd2922a7fe8312f77f53307e83a8",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-15T13:17:11Z",
       "updated_at": "2026-12-15T13:17:12Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3794485,
       "digest": "sha256:f29930b2b54d6c6b936132c483827954ded1903323f5af2f9509f807f109734c",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-15T13:17:11Z",
       "updated_at": "2026-12-15T13:17:12Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_windows_amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3379885,
       "digest": "sha256:c320084a87eaac4b2279fbf0e8a49af2d16e52ae845381b82a68312b4d3fc543",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-15T13:17:11Z",
       "updated_at": "2026-12-15T13:17:12Z",
       "browser_download_url": "https://github.com/hjr265/gittop/releases/download/v0.7.0/gittop_0.7.0_windows_arm64.zip"
